@@ -50,6 +50,7 @@ FAIReワークフローの導入支援のため、世界各地のパートナー
 多くの eDNA コミュニティやラボが FAIRe ガイドラインをワークフローに取り入れ、何千もの eDNA レコードを FAIR にしていることを嬉しく思います！
 
 **実装完了**
+
 - NOAA Atlantic Oceanographic Meteorological Laboratory ([AOML](https://www.aoml.noaa.gov/)) & Pacific Marine Environmental Laboratory ([PMEL](https://www.pmel.noaa.gov/))
 -	[Minderoo Foundation OceanOmics](https://www.minderoo.org/resources/oceanomics/)
 -	Pacific eDNA Coastal Observatory ([PECO](https://peco-project.weebly.com/)) - See the preprint [here](https://assets-eu.researchsquare.com/files/rs-10282151/v1_covered_ffb280f1-b4c9-406e-a7b7-ffe0aa6c1661.pdf?c=1783695589)
