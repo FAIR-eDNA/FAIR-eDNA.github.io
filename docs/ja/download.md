@@ -17,9 +17,10 @@ FAIRe FULLテンプレート（v1.0.2）のダウンロードは[こちら](http
 **注意**: このテンプレートには、FAIReチェックリストのすべての用語（特定のアッセイタイプ（ターゲット／メタバーコーディング）やサンプルタイプ（例：水、堆積物）に特化した用語を含む）が含まれます。アッセイタイプやサンプルタイプに基づいてカスタマイズされたテンプレートは、RコードのFAIR eDNAテンプレート生成器（FAIRe-ator）を使用して生成できます。
 
 ## コードとツール
-
+各スクリプトやツールの簡単な説明は、[利用可能なスクリプトとツール](https://fair-edna.github.io/ja/guidelines.html#_7)をご覧ください。詳細については、以下のリンクから各GitHubリポジトリをご確認ください。
 - [**FAIRe-ator**](https://github.com/FAIR-eDNA/FAIRe-ator/blob/main)（FAIR eDNA template generator）  
 - [**FAIReSheets**](https://github.com/aomlomics/fairesheets)（Google Sheets向けFAIReテンプレート生成器）
+- [**eDNA automated metadata**](https://github.com/jhuapl-bio/eDNA_automated_metadata)
 - [**FAIRe2NCBI**](https://github.com/aomlomics/FAIRe2NCBI)
 - [**FAIRe2ENA**](https://github.com/Minderoo-OceanOmics-Centre-UWA/FAIRe2ENA)
 - [**edna2obis**](https://github.com/aomlomics/edna2obis)
