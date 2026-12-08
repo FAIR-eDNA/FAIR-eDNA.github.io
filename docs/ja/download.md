@@ -18,6 +18,7 @@ FAIRe FULLテンプレート（v1.0.2）のダウンロードは[こちら](http
 
 ## コードとツール
 各スクリプトやツールの簡単な説明は、[利用可能なスクリプトとツール](https://fair-edna.github.io/ja/guidelines.html#_7)をご覧ください。詳細については、以下のリンクから各GitHubリポジトリをご確認ください。
+
 - [**FAIRe-ator**](https://github.com/FAIR-eDNA/FAIRe-ator/blob/main)（FAIR eDNA template generator）  
 - [**FAIReSheets**](https://github.com/aomlomics/fairesheets)（Google Sheets向けFAIReテンプレート生成器）
 - [**eDNA automated metadata**](https://github.com/jhuapl-bio/eDNA_automated_metadata)
