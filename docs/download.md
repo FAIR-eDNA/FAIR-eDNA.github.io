@@ -17,9 +17,11 @@ Click [here](https://github.com/FAIR-eDNA/FAIRe_checklist/blob/main/FAIRe_checkl
 **Note**: This template includes all terms from the FAIRe checklist, including those specifically tailored for certain assay types (i.e., targeted and metabarcoding) and sample types (e.g., water, sediment). Costumised template based on your assay type and sample type can be produced using the R code, FAIR eDNA template generator (FAIRe-ator). 
 
 ## Codes and tools
+See the [Available scripts and tools](https://fair-edna.github.io/guidelines.html#available-scripts-and-tools) section for a brief description of each script and tool, or follow the links below to their respective GitHub repositories for more detailed information. 
 
 - [**FAIRe-ator**](https://github.com/FAIR-eDNA/FAIRe-ator/blob/main) (FAIR eDNA template generator)
 - [**FAIReSheets**](https://github.com/aomlomics/fairesheets) (FAIR eDNA template generator for Google Sheets)
+- [**eDNA automated metadata**](https://github.com/jhuapl-bio/eDNA_automated_metadata)
 - [**FAIRe2NCBI**](https://github.com/aomlomics/FAIRe2NCBI)
 - [**FAIRe2ENA**](https://github.com/Minderoo-OceanOmics-Centre-UWA/FAIRe2ENA)
 - [**edna2obis**](https://github.com/aomlomics/edna2obis)
