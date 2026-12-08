@@ -49,10 +49,11 @@ FAIReワークフローの導入支援のため、世界各地のパートナー
 ## FAIRe 実装者（Implementors） ##
 多くの eDNA コミュニティやラボが FAIRe ガイドラインをワークフローに取り入れ、何千もの eDNA レコードを FAIR にしていることを嬉しく思います！
 
-**2025 実装完了**
-
-- NOAA (Atlantic Oceanographic Meteorological Laboratory ([AOML](https://www.aoml.noaa.gov/)) & Pacific Marine Environmental Laboratory ([PMEL](https://www.pmel.noaa.gov/)))
-- [Minderoo Foundation OceanOmics](https://www.minderoo.org/resources/oceanomics/)
+**実装完了**
+- NOAA Atlantic Oceanographic Meteorological Laboratory ([AOML](https://www.aoml.noaa.gov/)) & Pacific Marine Environmental Laboratory ([PMEL](https://www.pmel.noaa.gov/))
+-	[Minderoo Foundation OceanOmics](https://www.minderoo.org/resources/oceanomics/)
+-	Pacific eDNA Coastal Observatory ([PECO](https://peco-project.weebly.com/)) - See the preprint [here](https://assets-eu.researchsquare.com/files/rs-10282151/v1_covered_ffb280f1-b4c9-406e-a7b7-ffe0aa6c1661.pdf?c=1783695589)
+-	[Johns Hopkins Applied Physics Laboratory](https://www.jhuapl.edu/)
 
 <table style="border: none; border-collapse: collapse; width: auto; margin: 0 auto;">
   <tr>
