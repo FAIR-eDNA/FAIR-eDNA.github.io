@@ -56,16 +56,9 @@ FAIReワークフローの導入支援のため、世界各地のパートナー
 -	Pacific eDNA Coastal Observatory ([PECO](https://peco-project.weebly.com/)) - See the preprint [here](https://assets-eu.researchsquare.com/files/rs-10282151/v1_covered_ffb280f1-b4c9-406e-a7b7-ffe0aa6c1661.pdf?c=1783695589)
 -	[Johns Hopkins Applied Physics Laboratory](https://www.jhuapl.edu/)
 
-<table style="border: none; border-collapse: collapse; width: auto; margin: 0 auto;">
-  <tr>
-    <td style="border: none; text-align: center; vertical-align: middle;">
-      <img src="assets/images/noaa_logo.png" height="80">
-    </td>
-    <td style="border: none; text-align: center; vertical-align: middle;">
-      <img src="assets/images/minderoo_logo.png" height="80">
-    </td>
-  </tr>
-</table>
+<div align="center">
+    <img src="/assets/images/logos_implementation_complete.png" alt="implementation completed" width="95%">
+</div>
 
 **実装進行中**
 
